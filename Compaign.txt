@@ -1,0 +1,61 @@
+1. Understanding Key Metrics in Amazon Ads
+
+Studied and defined key campaign metrics:
+
+CTR% (Click Through Rate) → % of users clicking the ad
+
+CPC_USD (Cost Per Click) → cost paid for each click
+
+ACoS_% (Advertising Cost of Sale) → ad spend as % of revenue
+
+Conversion Rate_% → % of clicks that converted into orders
+
+Revenue_per_Click_USD → revenue generated per click
+
+Discussed their relevance in identifying profitable and non-performing keywords and campaigns.
+
+2. Role of AI and ML in Campaign Optimization
+
+Clarified that AI in ads includes both rule-based automation and machine learning prediction.
+
+Rule-based automation:
+
+Pause low-performing keywords (high ACoS, low conversion)
+
+Increase bids for high-performing keywords
+
+Reallocate budget for better ROI
+
+ML models:
+
+Predict Sales_USD, Orders, ACoS_% for better campaign planning
+
+Forecast future revenue and ad spend
+
+Continuously learn from real-time campaign data (feedback loop)
+
+3. Amazon Ads Backend & Workflow
+
+Discussed step-by-step process:
+
+ML model predicts keywords, bids, and budget allocation.
+
+Predictions submitted to Amazon Ad Server.
+
+User searches for products; auction determines which ad is shown.
+
+Ad impressions, clicks, and orders are recorded.
+
+Feedback loop sends performance data back to ML model for retraining and optimization.
+
+Highlighted importance of backend processing for real-time campaign execution.
+
+4. Dataset Analysis & ML Target Selection
+
+Columns in dataset reviewed: 'Campaign_Name', 'Ad_Group', 'Keyword', 'Match_Type', 'Impressions', 'Clicks', 'Spend_USD', 'Sales_USD', 'Orders', 'CTR_%', 'CPC_USD', 'ACoS_%', 'Conversion_Rate_%', 'Revenue_per_Click_USD', 'Day', 'Month', 'Weekday', 'Is_Weekend'
+
+Recommended prediction targets:
+
+Primary: Sales_USD
+
+Remaining columns to be used as features for the ML model.
